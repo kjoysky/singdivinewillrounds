@@ -168,7 +168,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .step p{margin:0;font-size:17px;color:var(--muted)}
 .order-cta{text-align:center;margin-top:40px}
 
-
 /* step-by-step ordering (compact, green, easy to read) */
 .howto{display:block}
 .howto-pic{margin:0 auto 30px;max-width:1000px}
@@ -228,7 +227,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .closing-quote blockquote p{margin:0 0 18px}
 .closing-btn{margin-top:36px}
 .closing-quote cite{display:block;margin-top:22px;font-style:normal;font-size:16px;color:var(--gold-2);letter-spacing:.02em}
-
 
 footer{background:var(--navy);color:#cbbd98;text-align:center;padding:50px 0;font-size:16px}
 footer a{color:var(--gold-2)}
@@ -460,6 +458,22 @@ section#about{padding:30px 0 36px}
 .helps-h{max-width:700px;margin:26px auto 10px!important;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:22px!important;color:var(--navy);text-align:center}
 .helps{margin-top:0!important}
 .helps-end{text-align:center;font-size:20px!important;font-style:italic;color:var(--navy);margin:14px 0 0!important}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.quotes blockquote{position:relative;margin:0;background:linear-gradient(180deg,#fff 0%,#fdf8ec 100%);border:1px solid rgba(201,160,70,.55);border-radius:18px;padding:46px 26px 22px;font-family:Georgia,serif;font-size:20px;font-style:italic;line-height:1.55;color:var(--navy);text-align:center;box-shadow:0 6px 20px rgba(19,33,74,.08)}
+.quotes blockquote::before{content:"\201C";position:absolute;top:-6px;left:50%;transform:translateX(-50%);font-family:Georgia,serif;font-style:normal;font-size:84px;line-height:1;color:var(--gold)}
+.quotes blockquote:nth-child(2){grid-column:1/-1}
+.quotes blockquote:first-child{grid-column:1/-1;font-size:22px;padding:50px 40px 26px}
+.quotes cite{display:block;margin-top:12px;font-family:Cinzel,Georgia,serif;font-style:normal;font-weight:700;font-size:15px;letter-spacing:.08em;color:var(--gold)}
+.quotes cite::before{content:"";display:block;width:40px;height:1px;background:var(--gold);margin:0 auto 10px}
+@media (max-width:760px){.quotes{grid-template-columns:1fr}}
+.helps-card{max-width:760px;margin:28px auto 0;background:linear-gradient(180deg,#fff 0%,#fdf8ec 100%);border:1px solid rgba(201,160,70,.55);border-radius:18px;padding:28px 34px 24px;box-shadow:0 6px 20px rgba(19,33,74,.08)}
+.helps-card .helps-h{margin:0 0 6px!important;letter-spacing:.04em}
+.helps-card .helps-h::after{content:"\2726";display:block;color:var(--gold);font-size:18px;margin-top:4px}
+.helps-card .helps{max-width:none;margin:14px 0 0!important}
+.helps-card .helps li{font-size:20px;line-height:1.45;margin:0;padding:12px 0 12px 46px;border-bottom:1px solid var(--cream-2)}
+.helps-card .helps li:last-child{border-bottom:none}
+.helps-card .helps li::before{top:12px;width:30px;height:30px}
+.helps-card .helps-end{margin:16px 0 0!important;padding-top:14px;border-top:1px solid rgba(201,160,70,.45)}
 .asof{text-align:center;font-size:15px;color:var(--muted);margin:14px 0 0}
 .costs{max-width:640px;margin:0 auto;background:#fff;border:1.5px solid var(--gold);border-radius:16px;padding:4px 20px 8px}
 .costs table{width:100%;border-collapse:collapse;font-size:20px}
@@ -522,11 +536,23 @@ section#about{padding:30px 0 36px}
 
 <section class="sp-sec stats-first">
   <div class="wrap">
-    <img class="sp-art" src="images/sponsor/stats.jpg" width="1600" height="900" alt="Where the Songs Are Reaching: 24,000+ song video views; 4,000+ hours of singing and praying; 12,000+ visits to the free song pages; 45+ countries on YouTube; about 100 countries visiting the Little Children in the Divine Will website each month.">
-    <p class="art-note">The &ldquo;about 100 countries&rdquo; count is everyone visiting the Little Children in the Divine Will website each month. The other numbers are for the songs.</p>
-    <img class="sp-art" src="images/sponsor/map.jpg" width="1600" height="900" alt="World map: sung in over 45 countries, including the United States, Canada, Mexico, Ireland, the United Kingdom, France, Nigeria, Kenya, South Africa, India, South Korea, Japan, the Philippines, Australia, and New Zealand." loading="lazy">
-    <p class="countries">Souls are singing the rounds in <strong>the United States, Australia, Canada, Ireland, the United Kingdom, the Philippines, South Africa, South Korea, India, Kenya, Nigeria, New Zealand, France, Japan, Mexico</strong> and many more countries.</p>
+    <img class="sp-art" src="images/sponsor/stats.jpg?v=3" width="1671" height="941" alt="Where the Songs Are Reaching: 24,000+ song video views; 4,000+ hours of singing and praying; 12,000+ visits to the free song pages; 10+ countries listening on YouTube; 36+ free round songs to download.">
+    <img class="sp-art" src="images/sponsor/map.jpg?v=3" width="1670" height="941" alt="World map: Sung Around the World, in the United States, Canada, Ireland, the United Kingdom, Belgium, India, South Korea, the Philippines, Australia, and New Zealand." loading="lazy">
+    <p class="countries">Souls are singing the rounds in <strong>the United States, Canada, Ireland, the United Kingdom, Belgium, India, South Korea, the Philippines, Australia, New Zealand</strong> and more countries around the world.</p>
     <p class="asof">Since the first album was shared in October 2026. Numbers from YouTube and website statistics, last updated December 5, 2026.</p>
+  </div>
+</section>
+
+<section class="sp-sec">
+  <div class="wrap sp-narrow">
+    <div class="ornament"><span>&#10022;</span></div>
+    <h2>What Listeners Are Saying</h2>
+    <div class="quotes">
+      <blockquote>These Sing Rounds are so beautiful. Thank you for making the time to make these Rounds and putting them together with the beautiful music. I believe this pleases the Divine Will. Fiat.<cite>T.</cite></blockquote>
+      <blockquote>I absolutely LOVE all of these round songs! They are so beautiful and so helpful! Thank you!<cite>A listener</cite></blockquote>
+      <blockquote>They are so beautiful and powerful! Thank you.<cite>A listener</cite></blockquote>
+      <blockquote>Thank you so much! They are such a beautiful gift.<cite>A listener</cite></blockquote>
+    </div>
   </div>
 </section>
 
@@ -562,14 +588,16 @@ section#about{padding:30px 0 36px}
       <figcaption>Here is a look at my desk as I create one of the round songs.</figcaption>
     </figure>
     <p class="costs-note">Behind every new round song are many hours of prayer, writing, music production, and loving attention to detail.</p>
-    <p class="helps-h">Your Sponsorship Helps:</p>
-    <ul class="helps">
+    <div class="helps-card">
+      <p class="helps-h">Your Sponsorship Helps:</p>
+      <ul class="helps">
       <li>Keep every round song freely available to listen to and download.</li>
       <li>Support the creation of new prayer songs and sing-along lyric videos.</li>
       <li>Cover the ongoing costs of music production, website hosting, and app maintenance.</li>
       <li>Bring the joy of singing in the Divine Will to more souls throughout the world.</li>
     </ul>
-    <p class="helps-end">Every gift, large or small, helps make this work possible.</p>
+      <p class="helps-end">Every gift, large or small, helps make this work possible.</p>
+    </div>
   </div>
 </section>
 
