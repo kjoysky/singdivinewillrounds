@@ -528,6 +528,9 @@ section#about{padding:30px 0 36px}
 .monthly-soon{background:var(--cream);border:1.5px dashed var(--gold);border-radius:12px;padding:16px;font-size:18px!important}
 @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat .num{font-size:38px}}
 @media (max-width:480px){.stats{grid-template-columns:1fr}.mode button{font-size:18px}}
+/* 6-item menu fits one line (12/07) */
+@media (min-width:861px){.nav a{margin-left:8px!important;margin-right:8px!important;font-size:15px!important;letter-spacing:.03em!important}}
+@media (min-width:861px) and (max-width:1000px){.nav a{margin-left:5px!important;margin-right:5px!important;font-size:13px!important;letter-spacing:.01em!important}}
 </style>
 <script>
 (function(){function z(){var w=window.innerWidth,v=Math.max(1,Math.min(w/1250,1.7));document.documentElement.style.setProperty('--z',v.toFixed(3));}z();window.addEventListener('resize',z);})();
@@ -544,6 +547,7 @@ section#about{padding:30px 0 36px}
       <a href="about.html">How the Songs Are Made</a>
       <a href="rounds.html">What Are Rounds?</a>
       <a href="around-the-world.html" class="on">Around the World</a>
+      <a href="support-the-music.html">Support the Music</a>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -626,73 +630,11 @@ section#about{padding:30px 0 36px}
 </section>
 
 <section class="sp-sec invite">
-  <div class="wrap">
-    <div class="sp-narrow">
-      <img class="invite-icon" src="images/sponsor/icon-invite.png" alt="" width="210" height="140" loading="lazy">
-      <h2>An Invitation to Share in This Work</h2>
-      <p>It is my heart&rsquo;s desire to keep these sung prayers freely available to souls throughout the world. If the songs have brought joy to your prayer life and you feel moved to support this little work, I warmly invite you to become a Music Sponsor through a monthly contribution or a one-time gift. Your generosity helps me continue bringing new round songs to life and sharing the beauty of praying in the Divine Will with others.</p>
-      <h3 class="sub-h">Helping Keep the Songs Free</h3>
-      <p>Behind every round song are many hours of prayer, reflection, writing, and musical preparation. There are also ongoing expenses involved in producing the songs, creating lyric videos, and maintaining the website and app, not including the many hours I devote to this work. Every gift, large or small, helps make this little endeavor possible.</p>
-    </div>
-    <div class="costs">
-      <p class="costs-h">Yearly Expenses</p>
-      <ul class="costs-list">
-        <li>Music production software<small>creating and producing each song</small></li>
-        <li>Design, website, and video tools<small>song covers, playlist art, lyric videos, the app, and the website</small></li>
-        <li>iPhone app membership<small>keeping the iPhone app in the App Store</small></li>
-        <li>Website address<small>singdivinewillrounds.com</small></li>
-      </ul>
-    </div>
-    <div class="helps-card">
-      <img class="helps-rose" src="images/sponsor/icon-rose.png" alt="" width="180" height="115" loading="lazy">
-      <p class="helps-h">Your Support Helps:</p>
-      <ul class="helps">
-        <li>Keep the songs free to listen to and download.</li>
-        <li>Make new round songs and lyric videos possible.</li>
-        <li>Cover website, app, and music production costs.</li>
-        <li>Share these sung prayers with more souls around the world.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="donate-sec sp-sec alt" id="give">
-  <div class="wrap">
-    <div class="ornament"><span>&#10022;</span></div>
-    <h2>Would You Like to Be a Music Sponsor?</h2>
-    <p class="sp-sub">Monthly sponsorship or a one-time gift of any amount. Use a debit or credit card. No PayPal account is needed.</p>
-    <div class="donate-box">
-      <p class="gstep"><span>1</span>Choose monthly or one time <em>(tap one)</em></p>
-      <div class="mode" role="tablist">
-        <button type="button" id="m-monthly" class="on" role="tab" aria-selected="true">Monthly Sponsor<small>a gift each month</small></button>
-        <button type="button" id="m-once" role="tab" aria-selected="false">One-Time Gift<small>give once</small></button>
-      </div>
-      <p class="gstep"><span>2</span>Choose an amount</p>
-      <div class="amounts" id="amts-monthly">
-        <button type="button" class="amt icon-amt" data-v="5"><img src="images/sponsor/icon-lily.png" alt="">$5<small>/mo</small></button>
-        <button type="button" class="amt icon-amt on" data-v="10"><img src="images/sponsor/icon-rose.png" alt="">$10<small>/mo</small></button>
-        <button type="button" class="amt icon-amt" data-v="25"><img src="images/sponsor/icon-star.png" alt="">$25<small>/mo</small></button>
-        <button type="button" class="amt icon-amt" data-v="50"><img src="images/sponsor/icon-crown.png" alt="">$50<small>/mo</small></button>
-      </div>
-      <div id="amts-once" hidden>
-        <div class="amounts">
-          <button type="button" class="amt" data-v="10">$10</button>
-          <button type="button" class="amt on" data-v="25">$25</button>
-          <button type="button" class="amt" data-v="50">$50</button>
-          <button type="button" class="amt" data-v="100">$100</button>
-        </div>
-        <label class="other">Or another amount: $<input id="d-other" type="text" inputmode="decimal" placeholder="0.00" aria-label="Another amount in dollars"></label>
-      </div>
-      <label class="note-label" for="d-note">Optional Note</label>
-      <textarea id="d-note" maxlength="250"></textarea>
-      <p class="note-count"><span id="d-count">0</span> of 250 letters</p>
-      <p class="gstep"><span>3</span>Give with a card or PayPal</p>
-      <div id="d-total">Your gift: $10.00 each month</div>
-      <p id="d-msg">Tap one of the buttons below:</p>
-      <div id="d-buttons"></div>
-      <div id="d-monthly-buttons"><p class="monthly-soon">Loading the monthly giving buttons&hellip;</p></div>
-      <p class="donate-fine">Monthly gifts can be stopped at any time from your PayPal account or by <a href="contact.html">contacting me</a>. Gifts go to Kristina Joy Nelson for the Sing Divine Will Rounds music ministry and are not tax-deductible. Paid safely through PayPal (card or PayPal account).</p>
-    </div>
+  <div class="wrap sp-narrow">
+    <img class="invite-icon" src="images/sponsor/icon-invite.png" alt="" width="210" height="140" loading="lazy">
+    <h2>Would you like to be a part of supporting this music?</h2>
+    <p>Learn how you can help keep these sung prayers free for souls around the world.</p>
+    <a class="btn btn-gold" href="support-the-music.html">Support the Music</a>
   </div>
 </section>
 
@@ -736,8 +678,5 @@ section#about{padding:30px 0 36px}
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&#10005; Close':'&#9776; Menu';});
 n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776; Menu';});});})();
 </script>
-<script src="js/sponsor.js?v=3"></script>
-<script src="https://www.paypal.com/sdk/js?client-id=BAAwH-Pu5FAdfPAn452GEohkPMu3FQ4ezVN3_DreC3aNzDu6E2MeZ7YUvB_LPf6eECbDmoWDxprcmJVgS8&currency=USD&intent=capture&enable-funding=card&disable-funding=paylater,venmo,credit"></script>
-<script src="https://www.paypal.com/sdk/js?client-id=BAAwH-Pu5FAdfPAn452GEohkPMu3FQ4ezVN3_DreC3aNzDu6E2MeZ7YUvB_LPf6eECbDmoWDxprcmJVgS8&vault=true&intent=subscription&enable-funding=card&disable-funding=paylater,venmo,credit" data-namespace="paypalSub"></script>
 </body>
 </html>
