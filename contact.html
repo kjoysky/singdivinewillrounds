@@ -403,6 +403,11 @@ section#about{padding:30px 0 36px}
 .contact-email{font-family:Georgia,serif;font-weight:700;font-size:22px!important;word-break:break-word}
 .contact-email a{color:var(--navy)}
 .contact-tip{font-size:17px!important;color:var(--muted)}
+.btn-copy{background:#fff;color:var(--navy);border:2px solid var(--navy);cursor:pointer}
+.btn-copy:hover{background:var(--navy);color:#fff}
+.btn-copy.done{background:#2f6b3a;border-color:#2f6b3a;color:#fff}
+.contact-box .copy-msg{font-size:18px;color:#2f6b3a;font-weight:700;min-height:0;margin:-6px 0 12px}
+.contact-box .copy-msg:empty{display:none}
 .contact-sign{color:var(--gold);font-weight:700;margin:0!important}
 @media (max-width:600px){.contact-box p{font-size:18px}.contact-email{font-size:19px!important}}
 .kj-mini{display:block;margin:0 auto 6px!important;width:96px;height:96px;object-fit:cover;object-position:50% 30%;border-radius:50%;border:2px solid var(--gold);box-shadow:0 6px 16px rgba(19,33,74,.18)}
@@ -449,6 +454,8 @@ section#about{padding:30px 0 36px}
     <div class="contact-box">
       <p>Questions about the CDs, the app, or the songs? I would love to hear from you!</p>
       <p class="contact-email"><a href="mailto:kjoysky31@gmail.com">kjoysky31@gmail.com</a></p>
+      <p><button class="btn btn-copy" type="button" id="copyEmail">Copy Email Address</button></p>
+      <p class="copy-msg" id="copyMsg" aria-live="polite"></p>
       <p><a class="btn btn-gold" href="mailto:kjoysky31@gmail.com?subject=Sing%20Divine%20Will%20Rounds">Send Me an Email</a></p>
       <p class="contact-tip"><strong>If you have any issues at all with your CDs,</strong> contact me and I will take care of it right away. Please include your name and order number.</p>
       <p class="contact-sign"><img class="kj-mini" src="images/kristina-joy.jpg" alt="Kristina Joy" width="480" height="640"> &mdash; Kristina Joy</p>
@@ -489,6 +496,19 @@ section#about{padding:30px 0 36px}
 (function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('sitenav');if(!b||!n)return;
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.innerHTML=o?'&#10005; Close':'&#9776; Menu';});
 n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776; Menu';});});})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('copyEmail'),m=document.getElementById('copyMsg'),e='kjoysky31@gmail.com';
+  if(!b)return;
+  function ok(){b.textContent='\u2713 Copied!';b.classList.add('done');m.textContent='Now paste it into the \u201cTo\u201d line of your email.';
+    setTimeout(function(){b.textContent='Copy Email Address';b.classList.remove('done');},4000);}
+  function old(){var t=document.createElement('textarea');t.value=e;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();t.setSelectionRange(0,99);var r=false;try{r=document.execCommand('copy');}catch(x){}document.body.removeChild(t);return r;}
+  b.addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(e).then(ok,function(){old()?ok():m.textContent='Please write down: '+e;});}
+    else{old()?ok():m.textContent='Please write down: '+e;}
+  });
+})();
 </script>
 </body>
 </html>
