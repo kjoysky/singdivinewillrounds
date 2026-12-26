@@ -1,7 +1,7 @@
 /* Sing Divine Will Rounds - music ministry gift page (PayPal, card or PayPal) with an optional note */
 (function(){
   function $(id){return document.getElementById(id);}
-  var amount=25, monthlyAmt=10, mode='monthly';
+  var amount=25, monthlyAmt=10, mode='once';
   function money(n){return '$'+n.toFixed(2);}
   function other(){var v=parseFloat(($('d-other').value||'').replace(/[$,\s]/g,''));return isFinite(v)?Math.round(v*100)/100:0;}
   function gift(){if(mode==='monthly')return monthlyAmt;var o=other();return $('d-other').value.trim()?o:amount;}
