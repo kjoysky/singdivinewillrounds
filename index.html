@@ -970,57 +970,134 @@ section.hero{padding:0}
 
 <main id="top">
 
-<section class="hero">
-  <div class="wrap">
-    <h1><span class="h1-sing">Sing</span> <em>Divine Will</em> Rounds</h1>
-    <div class="hero-flourish"><span class="fl-line"></span><span class="fl-line r"></span></div>
-    <p class="lead">Sung prayers to join Jesus in the Rounds of the Divine Will, inspired by the <em>Book of Heaven</em> of Luisa Piccarreta.</p>
-    <div class="showcase">
-      <div class="show-col"><a class="show-group" href="#playlist-1">
-        <div class="covers">
-          <img src="images/playlist-1-cd.jpg" alt="Playlist 1 CD in its case">
-          <img src="images/playlist-2-cd.jpg" alt="Playlist 2 CD in its case">
-        </div>
-      </a><div class="col-cta"><a class="btn" href="#playlist-1"><span aria-hidden="true" style="display:inline-block;width:0;height:0;border-top:.38em solid transparent;border-bottom:.38em solid transparent;border-left:.62em solid currentColor;margin-right:.6em;vertical-align:-.05em"></span>Listen to Playlists</a></div></div>
-      <div class="show-col"><a class="show-group" href="#app">
-        <div class="phones">
-          <span class="phone"><img src="images/app/1-home.jpg" alt="The Sing Rounds app home screen"></span>
-          <span class="phone"><img src="images/app/3-nowplaying.jpg" alt="The Sing Rounds app playing a song"></span>
-        </div>
-      </a><div class="col-cta col-cta-app"><a class="btn" href="#app">Learn About the App</a><a class="hero-badge" href="https://apps.apple.com/us/app/sing-divine-will-rounds/id6831215446?pt=128593619&amp;ct=web-home&amp;mt=8" target="_blank" rel="noopener"><img src="images/app-store-badge.svg" alt="Download the Sing Divine Will Rounds app on the App Store"></a><a class="hero-badge" href="https://play.google.com/store/apps/details?id=com.kristina.singdivinewillrounds&amp;referrer=utm_source%3Dwebsite%26utm_campaign%3Dweb-home" target="_blank" rel="noopener"><img src="images/google-play-badge.png" alt="Get the Sing Divine Will Rounds app on Google Play"></a></div></div>
-    </div>
-  </div>
-</section>
-
-
 <style>
-.free-intro{background:var(--cream);padding:44px 0}
-.free-intro .fi-card{max-width:1000px;margin:0 auto;padding:34px 40px 36px;background:#fff;border:2px solid var(--gold);border-radius:18px;text-align:center}
-.free-intro h2{margin:0 0 14px;color:var(--navy)}
-.free-intro p{max-width:820px;margin:0 auto 18px;font-size:22px;line-height:1.55;color:var(--ink)}
-.free-intro .fi-card>p:last-child{margin-bottom:0}
-.free-intro .fi-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:4px 0 24px}
-.free-intro .btn{box-sizing:border-box;width:296px;min-height:64px;display:flex;align-items:center;justify-content:center;padding:10px 5px;font-size:17px;letter-spacing:.02em;line-height:1.25;text-align:center;text-decoration:none;border:2.5px solid var(--navy)}
-@media (max-width:600px){.free-intro{padding:26px 0}.free-intro .fi-card{padding:26px 18px 28px}.free-intro p{font-size:20px}.free-intro .btn{width:100%;max-width:310px}}
+/* 12/26 illuminated home page top */
+.banner{position:relative;zoom:1!important;padding:0!important;text-align:center;color:#fff;background:#1b2550 url(images/scene-dance.jpg) 50% 28%/cover no-repeat;border-bottom:4px solid var(--gold)}
+.banner::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(19,33,74,.68) 0%,rgba(19,33,74,.78) 60%,rgba(19,33,74,.9) 100%)}
+.banner .in{position:relative;max-width:min(1000px,72vw);margin:0 auto;padding:clamp(92px,8vw,140px) 0 48px}
+.banner h1{margin:0;font-family:Cinzel,Georgia,serif;font-weight:700;color:#fff;line-height:1.05;font-size:clamp(36px,5.2vw,82px);letter-spacing:.03em;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.banner h1 .sing{display:block;font-size:1.2em}
+.banner h1 em{font-style:normal;background:linear-gradient(180deg,#fbe9a6 10%,#e2b64a 55%,#c8983a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 10px rgba(0,0,0,.55))}
+.banner h2{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--gold-2);font-size:clamp(27px,2.7vw,42px);line-height:1.15;margin:0 0 10px;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.banner p{font-size:clamp(21px,1.85vw,29px);line-height:1.5;margin:0 0 16px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 14px rgba(13,22,54,.9)}
+.banner .g-rule{max-width:520px;color:var(--gold-2);margin:12px auto 16px}
+.g-rule{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);max-width:340px;margin:10px auto 16px}
+.g-rule i{flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+.g-rule i:last-child{transform:scaleX(-1)}
+.g-rule b{font-size:20px;line-height:1;font-weight:400}
+.navy-btn,.gold-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;box-sizing:border-box;min-height:64px;padding:12px 38px;border-radius:18px;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:clamp(18px,1.7vw,26px);line-height:1.2;text-decoration:none;transition:transform .15s}
+.navy-btn{background:linear-gradient(180deg,#1d3170,#101b40);color:#f4dc98;border:3px solid var(--gold);box-shadow:inset 0 0 0 2px #0d1636,0 8px 22px rgba(19,33,74,.35)}
+.gold-btn{background:linear-gradient(180deg,#f6dc93,#d9ac4c);color:var(--navy);border:3px solid #a97f2c;box-shadow:inset 0 0 0 2px #fbeab8,0 8px 20px rgba(150,110,30,.3)}
+.navy-btn:hover,.gold-btn:hover{transform:translateY(-2px)}
+.tri{width:0;height:0;border-top:.42em solid transparent;border-bottom:.42em solid transparent;border-left:.68em solid var(--gold-2)}
+.gift{position:relative;padding:22px 0 0!important;background:radial-gradient(circle at 50% 20%,#fffdf6,#fbf1da 75%)}
+.gift .frame{position:relative;max-width:1160px;margin:0 auto;padding:26px 60px 58px;text-align:center}
+.gift h2,.ways-title h2{font-family:Cinzel,Georgia,serif;font-weight:700;margin:0}
+.gift h2{color:var(--navy);font-size:clamp(29px,4vw,50px);display:flex;align-items:center;justify-content:center;gap:18px;line-height:1.15}
+.gift p{max-width:860px;margin:12px auto 20px;font-size:23px;line-height:1.5;color:var(--ink)}
+.gift p.share{margin:0 auto;font-weight:700;color:var(--navy)}
+.gift .g-rule{margin:22px auto 12px}
+.fl{width:104px;height:36px;flex:none;fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round}
+.fl.r{transform:scaleX(-1)}
+.corner{position:absolute;width:92px;height:92px;fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;top:0}
+.corner.l{left:0}.corner.r{right:0;transform:scaleX(-1)}
+.ways{padding:0 0 46px!important;background:#fbf1da}
+.ways-title{position:relative;text-align:center;z-index:2}
+.ways-title::before{content:"";position:absolute;left:0;right:0;top:50%;height:26px;margin-top:-13px;background:var(--navy);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.ways-title h2{position:relative;display:inline-flex;align-items:center;gap:16px;color:#f4dc98;background:linear-gradient(180deg,#1d3170,#101b40);border:4px solid var(--gold);box-shadow:inset 0 0 0 3px #0d1636,inset 0 0 0 4px rgba(232,198,106,.6),0 8px 20px rgba(19,33,74,.3);border-radius:26px;padding:15px 34px;font-size:clamp(23px,3vw,38px);line-height:1.15}
+.ways-title .fl{width:62px;height:24px}
+.ways .sub{text-align:center;font-size:23px;margin:18px 16px 22px;color:var(--ink)}
+.ways-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1240px;margin:0 auto;padding:0 24px}
+.way{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:var(--ink);background:#fffaf0;border:2px solid var(--gold);outline:1.5px solid rgba(201,160,70,.55);outline-offset:-8px;border-radius:20px;padding:12px 12px 24px;box-shadow:0 8px 22px rgba(120,90,30,.16);transition:transform .15s,box-shadow .15s}
+.way:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(120,90,30,.28)}
+.way-pic{position:relative;width:100%;height:240px;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 42%,#fffdf4,#f3dfae 95%);display:flex;align-items:center;justify-content:center}
+.way h3{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--navy);font-size:25px;line-height:1.15;margin:16px 6px 0;min-height:2.3em;display:flex;align-items:center;justify-content:center}
+.way .g-rule{width:64%;margin:8px auto 8px;gap:8px}.way .g-rule b{font-size:15px}
+.way p{font-size:20px;line-height:1.4;margin:0 10px 18px}
+.way-btn{margin-top:auto;box-sizing:border-box;width:calc(100% - 28px);min-height:54px;display:flex;align-items:center;justify-content:center;padding:8px 6px;border-radius:14px;font-family:Cinzel,Georgia,serif;font-weight:700;font-size:17px;color:#f4dc98;background:linear-gradient(180deg,#1d3170,#101b40);border:2.5px solid var(--gold)}
+.p-phone{position:absolute;width:94px;border:5px solid #10131f;border-radius:18px;box-shadow:0 10px 20px rgba(0,0,0,.38);box-sizing:border-box}
+.p-phone.a{left:calc(50% - 100px);top:16px;transform:rotate(-7deg)}.p-phone.b{left:calc(50% + 4px);top:20px;transform:rotate(6deg)}
+.p-cd{position:absolute;width:62%;max-width:178px;box-shadow:0 10px 18px rgba(0,0,0,.35)}
+.p-cd.a{left:7%;top:24px;transform:rotate(-6deg)}.p-cd.b{right:6%;bottom:22px;transform:rotate(7deg)}
+.p-bk{position:absolute;height:166px;box-shadow:0 10px 18px rgba(0,0,0,.35);border-radius:3px}
+.p-bk.a{left:calc(50% - 107px);top:32px;transform:rotate(-7deg)}.p-bk.b{left:calc(50% + 2px);top:42px;transform:rotate(6deg)}
+.way-pic.full img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.everywhere{position:relative;padding:20px 24px!important;background:var(--navy);border-top:4px solid var(--gold);border-bottom:4px solid var(--gold);color:#fbf0d0;text-align:center;font-size:25px;display:flex;align-items:center;justify-content:center;gap:16px}
+.everywhere svg{width:46px;height:46px;flex:none;fill:none;stroke:var(--gold-2);stroke-width:2}
+@media (max-width:1000px){.ways-grid{grid-template-columns:repeat(2,1fr);max-width:680px}}
+@media (max-width:860px){
+ .banner{background-position:42% 0}
+ .banner .in{max-width:none;padding:84px 20px 36px}
+ .banner h1{font-size:clamp(33px,9.6vw,60px);letter-spacing:.01em}
+ .banner p{font-size:21px}
+ .gift .frame{padding:26px 20px 44px}.gift h2 .fl{display:none}.corner{width:54px;height:54px}
+ .gift p{font-size:21px}
+}
+@media (max-width:560px){
+ .navy-btn,.gold-btn{width:100%;max-width:350px;padding:12px 6px;font-size:clamp(16px,4.7vw,19px);white-space:nowrap}
+ .ways-title{padding:0 14px}.ways-title .fl{display:none}.ways-title h2{padding:13px 18px}
+ .ways-grid{grid-template-columns:1fr;max-width:400px;padding:0 20px}
+ .way-pic.full{height:auto;aspect-ratio:1/1}
+ .way h3{min-height:0}.everywhere{font-size:21px}
+}
 </style>
-<section class="free-intro" id="free-songs">
-  <div class="wrap">
-    <div class="fi-card">
-      <h2>All the Songs Are Free!</h2>
-      <p>Every song is freely available to listen to and download on the Little Children in the Divine Will website. No purchase, subscription, or donation is necessary.</p>
-      <div class="fi-btns"><a class="btn btn-gold" href="https://www.littlechildreninthedivinewill.com/sing-rounds-playlists" target="_blank" rel="noopener">Listen &amp; Download for Free</a></div>
-      <p>As the music has reached more souls, some have requested additional ways to enjoy and pray with the sung Rounds. In response, iPhone and Android apps, CDs, and printed lyric booklets have been made available. For those who have asked how they can support the creation of new songs, there is also an opportunity to make a donation.</p>
-      <div class="fi-btns">
-        <a class="btn btn-gold" href="https://apps.apple.com/us/app/sing-divine-will-rounds/id6831215446?pt=128593619&amp;ct=web-home&amp;mt=8" target="_blank" rel="noopener">iPhone App</a>
-        <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=com.kristina.singdivinewillrounds&amp;referrer=utm_source%3Dwebsite%26utm_campaign%3Dweb-home" target="_blank" rel="noopener">Android App</a>
-        <a class="btn btn-gold" href="#order">CDs</a>
-        <a class="btn btn-gold" href="lyric-booklets.html">Lyric Booklets</a>
-        <a class="btn btn-gold" href="support-the-music.html">Make a Donation</a>
-      </div>
-      <p>All of these options are entirely optional. Above all, the music is a gift to be freely enjoyed and shared.</p>
-    </div>
+<section class="banner" id="welcome">
+  <div class="in">
+    <h1><span class="sing">Sing</span> <em>Divine Will</em> Rounds</h1>
+    <div class="g-rule" aria-hidden="true"><i></i><b>&#10022;</b><i></i></div>
+    <h2>Welcome!</h2>
+    <p>Sing Divine Will Rounds is a collection of rounds (Divine Will prayers) set to music. The songs are inspired by the <em>Book of Heaven</em>, the writings of the Servant of God Luisa Piccarreta on living in the Divine Will.</p>
+    <p>In the Rounds, a soul joins Jesus in visiting all that God has done, from Creation, to Redemption, to Sanctification, and offers Him love, thanks, and praise in the name of everyone. These songs make the Rounds easy to pray. Simply listen and sing along with your voice or even just in your heart.</p>
   </div>
 </section>
+
+<section class="gift" id="free-songs">
+  <div class="frame">
+    <svg class="corner l" viewBox="0 0 100 100" aria-hidden="true"><path d="M3 97V30C3 12 12 3 30 3h67M10 97V38C10 20 20 10 38 10h59M10 38c14 2 26-6 28-28M16 16c10 0 20 8 20 20 0 9-12 9-12 1 0-5 6-6 7-2M36 18c10-6 22-4 26 4 3 7-6 11-9 5M18 36c-6 10-4 22 4 26 7 3 11-6 5-9"/></svg><svg class="corner r" viewBox="0 0 100 100" aria-hidden="true"><path d="M3 97V30C3 12 12 3 30 3h67M10 97V38C10 20 20 10 38 10h59M10 38c14 2 26-6 28-28M16 16c10 0 20 8 20 20 0 9-12 9-12 1 0-5 6-6 7-2M36 18c10-6 22-4 26 4 3 7-6 11-9 5M18 36c-6 10-4 22 4 26 7 3 11-6 5-9"/></svg>
+    <h2><svg class="fl " viewBox="0 0 120 40" aria-hidden="true"><path d="M4 26C30 34 58 34 84 20c10-6 24-8 28 0 3 7-6 12-11 7-4-4 0-9 4-7M40 30C48 14 66 8 78 12c7 3 5 11-1 10M22 30c4-8 12-12 20-10"/></svg><span>All the Songs Are Free!</span><svg class="fl r" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 26C30 34 58 34 84 20c10-6 24-8 28 0 3 7-6 12-11 7-4-4 0-9 4-7M40 30C48 14 66 8 78 12c7 3 5 11-1 10M22 30c4-8 12-12 20-10"/></svg></h2>
+    <p>Every song is freely available to listen to and download on the Little Children in the Divine Will website. No purchase, subscription, or donation is necessary.</p>
+    <a class="gold-btn" href="https://www.littlechildreninthedivinewill.com/sing-rounds-playlists" target="_blank" rel="noopener">Listen &amp; Download for Free</a>
+    <div class="g-rule" aria-hidden="true"><i></i><b>&#9829;&#xFE0E;</b><i></i></div>
+    <p class="share">The music is a gift, so please enjoy it, pray with it, and share it!</p>
+  </div>
+</section>
+
+<section class="ways" id="more-ways">
+  <div class="ways-title"><h2><svg class="fl " viewBox="0 0 120 40" aria-hidden="true"><path d="M4 26C30 34 58 34 84 20c10-6 24-8 28 0 3 7-6 12-11 7-4-4 0-9 4-7M40 30C48 14 66 8 78 12c7 3 5 11-1 10M22 30c4-8 12-12 20-10"/></svg><span>More Ways to Sing the Rounds</span><svg class="fl r" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 26C30 34 58 34 84 20c10-6 24-8 28 0 3 7-6 12-11 7-4-4 0-9 4-7M40 30C48 14 66 8 78 12c7 3 5 11-1 10M22 30c4-8 12-12 20-10"/></svg></h2></div>
+  <p class="sub">Optional resources for those who would like them.</p>
+  <div class="ways-grid">
+      <a class="way" href="#app">
+        <div class="way-pic"><img class="p-phone a" src="images/app/1-home.jpg" alt="The Sing Rounds app home screen"><img class="p-phone b" src="images/app/3-nowplaying.jpg" alt="The Sing Rounds app playing a song"></div>
+        <h3>The Sing Rounds App</h3>
+        <div class="g-rule" aria-hidden="true"><i></i><b>&#10022;</b><i></i></div>
+        <p>Enjoy ad-free listening on iPhone and Android.</p>
+        <span class="way-btn">Learn More &rsaquo;</span>
+      </a>
+      <a class="way" href="#order">
+        <div class="way-pic"><img class="p-cd a" src="images/playlist-1-cd.jpg" alt="Playlist 1 CD"><img class="p-cd b" src="images/playlist-2-cd.jpg" alt="Playlist 2 CD"></div>
+        <h3>Music CDs</h3>
+        <div class="g-rule" aria-hidden="true"><i></i><b>&#10022;</b><i></i></div>
+        <p>Bring the sung Rounds into your home or car.</p>
+        <span class="way-btn">Learn More &rsaquo;</span>
+      </a>
+      <a class="way" href="lyric-booklets.html">
+        <div class="way-pic"><img class="p-bk a" src="images/lyric-book-1.jpg" alt="Playlist 1 lyric booklet"><img class="p-bk b" src="images/lyric-book-2.jpg" alt="Playlist 2 lyric booklet"></div>
+        <h3>Lyric Booklets</h3>
+        <div class="g-rule" aria-hidden="true"><i></i><b>&#10022;</b><i></i></div>
+        <p>Follow along with beautiful, large-print lyrics.</p>
+        <span class="way-btn">Learn More &rsaquo;</span>
+      </a>
+      <a class="way" href="support-the-music.html">
+        <div class="way-pic full"><img src="images/support-heart.jpg" alt="Open hands holding a glowing golden heart"></div>
+        <h3>Support the Music</h3>
+        <div class="g-rule" aria-hidden="true"><i></i><b>&#10022;</b><i></i></div>
+        <p>Help bring more sung Rounds to souls around the world.</p>
+        <span class="way-btn">Make a Donation &rsaquo;</span>
+      </a>
+  </div>
+</section>
+
+<section class="everywhere"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M3 24h42M24 3v42M24 3c-15 12-15 30 0 42M24 3c15 12 15 30 0 42M7 13h34M7 35h34"/></svg><span>A gift of music for souls everywhere.</span></section>
 
 <section class="playlist" id="playlist-1" style="--bg:url(images/scene-dance.jpg)">
   <div class="wrap">
